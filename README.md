@@ -18,7 +18,7 @@ This repository contains no code or binaries. Each component has its own reposit
 ## How the pieces fit
 
 - **Local log:** CurveReader records the sensors and controls of the computer where FanControl runs.
-- **Remote view:** on computer A, DataServer publishes the data. On computer B, RemoteSensors shows it inside FanControl.
+- **Remote view:** On computer A, DataServer publishes the data. On computer B, RemoteSensors shows it inside FanControl.
 - **Remote log:** instead of (or as well as) viewing it, WatchTower on computer B records the data published by DataServer into a local log.
 - **Configuration:** WatchTower has one tab for each plugin and one File > Save for all of them.
 
