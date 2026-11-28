@@ -31,8 +31,8 @@ This repository contains no code or binaries. Each component has its own reposit
 
 | Component | Version |
 |---|---|
-| FanControl.CurveReader | 2.3 |
-| FanControl.DataServer | 2.0 |
+| FanControl.CurveReader | 2.3.1 |
+| FanControl.DataServer | 2.0.1 |
 | FanControl.RemoteSensors | 2.0 |
 | FanControl.WatchTower | 1.0 |
 
