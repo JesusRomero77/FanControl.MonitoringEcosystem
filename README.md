@@ -34,7 +34,7 @@ This repository contains no code or binaries. Each component has its own reposit
 | FanControl.CurveReader | 2.3.1 |
 | FanControl.DataServer | 2.0.1 |
 | FanControl.RemoteSensors | 2.0 |
-| FanControl.WatchTower | 1.0 |
+| FanControl.WatchTower | 1.1 |
 
 DataServer and RemoteSensors 2.0 work together. WatchTower 1.0 needs CurveReader 2.3, RemoteSensors 2.0 and DataServer 2.0 or later. Tested with FanControl v273 and later.
 
